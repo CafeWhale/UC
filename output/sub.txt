@@ -1,1 +1,2 @@
 https://raw.githubusercontent.com/CafeWhale/UcAmnezia/refs/heads/main/UcAmnezia.txt
+https://raw.githubusercontent.com/CafeWhale/UC/refs/heads/main/output/X.txt
