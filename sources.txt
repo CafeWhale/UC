@@ -16,3 +16,4 @@ https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/8.tx
 https://raw.githubusercontent.com/ProblemTheCode/SylphNet-public/main/sub/sub_plain.txt
 https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/in/all.txt
 https://raw.githubusercontent.com/UCSubLink/UCIRANIR/refs/heads/main/output/X.txt
+https://lantern.darkpx.workers.dev/sub
